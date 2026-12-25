@@ -29,12 +29,12 @@ Hi there! 👋 I'm Swaliya Halgale
 - Machine Learning
 - Web Development
 
-💻 Languages & Tools
-"Python"
-"Java" 
-"C"
-"HTML5"
-"CSS3" 
+💻 Languages & Tools:
+"Python",
+"Java",
+"C",
+"HTML5",
+"CSS3", 
 "GitHub"
 
 🌱 Currently Learning
