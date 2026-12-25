@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi there! 👋 I'm Swaliya Halgale
 
-<!--
-**swaliyahalgale-crypto/swaliyahalgale-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+💫 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Python and Java.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Passionate about coding and building projects.
+- 🎯 My goal is to become a Software Engineer.
+
+🛠️ Technical Skills
+
+- Python
+- Java
+- C Programming
+- HTML & CSS
+- Machine Learning
+
+🚀 My Projects
+
+- Weather Application
+- Student Grade Analyzer
+- Student Performance Prediction System
+
+📚 Currently Learning
+
+- Python Development
+- FastAPI
+- Machine Learning
+- Web Development
+
+📫 Connect With Me
+
+- GitHub: https://github.com/swaliyahalgale-crypto
+
+---
+
+⭐ Thanks for visiting my profile!
