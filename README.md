@@ -4,10 +4,9 @@ Hi there! 👋 I'm Swaliya Halgale
 
 💫 About Me
 
-- 🌱 Currently learning Python and Java.
+- 🌱 Python and Java.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 💻 Passionate about coding and building projects.
-- 🎯 My goal is to become a Software Engineer.
 
 🛠️ Technical Skills
 
@@ -15,7 +14,7 @@ Hi there! 👋 I'm Swaliya Halgale
 - Java
 - C Programming
 - HTML & CSS
-- Machine Learning
+- Artificial Intelligence & Machine Learning
 
 🚀 My Projects
 
@@ -30,10 +29,23 @@ Hi there! 👋 I'm Swaliya Halgale
 - Machine Learning
 - Web Development
 
+💻 Languages & Tools
+"Python"
+"Java" 
+"C"
+"HTML5"
+"CSS3" 
+"GitHub"
+
+🌱 Currently Learning
+- FastAPI
+- Machine Learning
+- Web Development
+
+🎯 My Goal
+To become a skilled Software Engineer by learning, practising, and building real-world projects.
+
 📫 Connect With Me
-
-- GitHub: https://github.com/swaliyahalgale-crypto
-
 ---
-
+- GitHub: https://github.com/swaliyahalgale-crypto
 ⭐ Thanks for visiting my profile!
